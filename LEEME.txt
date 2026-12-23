@@ -1,0 +1,153 @@
+YOVOY — viajes, historias y documentales
+========================================
+
+Archivos (súbalos todos, sin cambiarles el nombre; los mismos 6 de antes):
+  index.html, sw.js, manifest.webmanifest,
+  icon-192.png, icon-512.png, icon-maskable.png
+
+
+
+0. El nuevo nombre: YovoY
+-------------------------
+La app ahora se llama YovoY y sirve para todo el proyecto: viajes,
+historias, documentales y series. Sus datos siguen intactos.
+- Puede dejar el repositorio de GitHub con el nombre "rodando": la
+  dirección sigue igual. Si le cambia el nombre, la dirección cambia y
+  tiene que volver a instalar la app.
+- El nombre del ícono en el celular puede tardar en cambiar. Si quiere
+  forzarlo: guarde un respaldo, desinstale el ícono y vuelva a instalar
+  desde Chrome.
+
+1. Subirla a GitHub (los mismos pasos que hizo con la Bitácora)
+---------------------------------------------------------------
+Use la MISMA cuenta de GitHub de la Bitácora. Así las dos apps quedan
+en el mismo sitio y se pueden conectar.
+
+  a) En Chrome active "Sitio de escritorio" (menú de los tres puntos).
+  b) Abra github.com/new. Nombre: rodando   ·   "Public"   ·
+     "Create repository".
+  c) Toque "uploading an existing file" > "choose your files", elija
+     los 6 archivos de la lista y toque "Commit changes".
+  d) Vaya a github.com/SU-USUARIO/rodando/settings/pages
+     En "Branch" elija "main", deje "/ (root)" y toque "Save".
+  e) Espere uno o dos minutos. Su app queda en:
+         https://SU-USUARIO.github.io/rodando/
+
+
+2. Instalarla
+-------------
+Quite "Sitio de escritorio", abra esa dirección en Chrome y toque
+el menú (tres puntos) > "Instalar app" o "Agregar a pantalla principal".
+Le queda un ícono azul con una ruta magenta, al lado de la Bitácora.
+
+
+3. Conectarla con la Bitácora (opcional, recomendado)
+------------------------------------------------------
+En YovoY: Más > Conexión con la Bitácora > marque
+"Anotar también en la Bitácora" y elija la cuenta de donde sale la
+plata (Efectivo, Bancolombia o Nu).
+Desde ese momento, cada gasto e ingreso del viaje se anota también en
+la Bitácora y no tiene que escribirlo dos veces. Esa opción solo
+aparece si las dos apps están en el mismo GitHub.
+
+
+4. Respaldo cada semana
+-----------------------
+Más > Respaldo > "Guardar respaldo" y mándeselo por WhatsApp o a su
+Drive. Es aparte del respaldo de la Bitácora: guarde los dos.
+
+
+5. Actualizarla
+---------------
+Suba los archivos nuevos al mismo repositorio "rodando" con
+"Add file" > "Upload files". Si GitHub pregunta, reemplace los que ya
+estaban. Sus datos no se tocan.
+
+
+6. El mapa (pestaña Ruta)
+-------------------------
+- Toque cualquier punto del mapa para agregarlo como etapa o guardarlo
+  en "Mis lugares" (camping, taller, dormida, comida, gasolina, paisaje).
+- Las etapas de la ruta sugerida ya salen ubicadas. Si escribió otras a
+  mano, toque "Ubicar etapas en el mapa" y la app las busca sola.
+- "Trazar por carretera" cambia las líneas rectas por las vías reales y
+  ajusta los kilómetros de cada tramo. Necesita internet.
+- En "Anotar el día" toque "Usar mi ubicación": el mapa dibuja en café
+  lo que de verdad ha rodado.
+- Sin señal se ve un mapa simple con los países y su ruta; las calles
+  vuelven cuando hay internet.
+
+Con Google Maps:
+- "Cómo llegar a ..." y "Abrir en Google Maps hasta ..." abren la
+  navegación con las próximas paradas (Google acepta máximo 3 paradas
+  intermedias en el celular).
+- Para traer un sitio de Google Maps: mantenga presionado el punto en
+  Google Maps, copie los números que salen arriba (ej. 4.71101, -74.07209)
+  y péguelos en "Traer un punto de Google Maps".
+- Para ver toda su ruta dentro de Google Maps: toque "Pasar a Google Mis
+  Mapas (KML)". Desde un computador entre a mymaps.google.com, cree un
+  mapa nuevo, toque "Importar" y elija el archivo. Ese mapa aparece en la
+  app de Google Maps en Guardados > Mapas.
+
+Con calimoto:
+- Toque "Pasar a calimoto (GPX)" y elija las próximas 3, 6 o toda la
+  ruta. Abra el archivo desde Descargas y elija calimoto: entra como ruta
+  planeada y calimoto la ajusta a sus carreteras con curvas.
+- Para tramos largos es mejor pasarle pocas etapas a la vez.
+
+7. La moto en dibujo (pestaña Moto)
+-----------------------------------
+- Cada número del dibujo es una parte para revisar: llantas, frenos,
+  cadena, aceite, filtro, motor, luces, suspensión, mandos, batería,
+  equipaje y tanque. Tóquelo y le dice qué mirar.
+- El color sale del mantenimiento: verde al día, amarillo pronto,
+  rojo ya toca. Desde ahí mismo puede marcar "Ya hice".
+- "Valores de fábrica de la V-Strom 160" llena la ficha y ajusta el
+  mantenimiento con los datos de Suzuki. La presión de las llantas y el
+  aceite no están publicados: anótelos del manual en "Editar ficha".
+
+
+8. Relatos (pestaña nueva)
+--------------------------
+- "Nueva historia" con la plantilla "Episodio de oficio" trae una
+  estructura de 10 minutos (gancho, ruta, lugar, oficio, Preguntas del
+  más acá, comida, cierre), lista de tomas, preguntas y equipo.
+  Todo se puede cambiar, mover o borrar.
+- Personas: anote a quién va a grabar y marque cuando le dé la
+  autorización de uso de imagen.
+- "Apunte rápido" (también en Hoy): una frase, un momento o una toma
+  que no puede faltar, con hora y ubicación.
+- "Guion para compartir" arma un texto con todo para mandarlo al grupo.
+- "Armar el relato del viaje" junta el diario y los apuntes por días.
+- Todo esto entra en el respaldo.
+
+9. Lo nuevo de las historias
+----------------------------
+- Ubicación del rodaje: en "Editar datos" toque "Buscar el lugar" o
+  "Usar mi ubicación". Con eso aparecen la altitud, el clima de ese día
+  (16 días antes), la hora del amanecer, el atardecer y la luz dorada,
+  y "¿A qué distancia está?" desde donde usted esté.
+- Serie y número de episodio: las historias se agrupan por serie.
+- Hospedaje: anote opciones, precio y contacto, y marque la elegida.
+- Recomendados: comida, sitios, oficios y gente; también trae sitios
+  cercanos de Wikipedia y enlaces de búsqueda en Google Maps.
+- Gastos del rodaje: escriba "Quiénes van" y la app reparte por
+  partes iguales y dice quién le pasa plata a quién.
+- Apuntes: se pueden dictar o grabar como nota de voz. Las notas de voz
+  quedan guardadas en el celular y no entran en el respaldo.
+- En Hoy aparece el próximo rodaje. En Ruta, el clima y la altitud de
+  la siguiente etapa.
+- El clima y la altitud vienen de Open-Meteo, y los sitios de Wikipedia.
+  Necesitan internet; la hora del sol se calcula sin internet.
+
+10. Colores y letra (Apariencia)
+--------------------------------
+La app arranca con el tema "Cuaderno de rodaje": papel, tinta azul y
+títulos en letra de guion. El ícono también cambió a esos colores.
+- Para cambiarlo: Más > Apariencia. Hay cinco temas: Cuaderno de
+  rodaje, Panela, Páramo, V-Strom negra y el Original.
+- Ahí mismo escoge claro, oscuro o "como el celular".
+- El tema se guarda en el celular y no cambia sus datos.
+- El ícono nuevo puede tardar en verse en la pantalla de inicio. Si no
+  cambia: guarde un respaldo, quite el ícono y vuelva a instalar desde
+  Chrome.
